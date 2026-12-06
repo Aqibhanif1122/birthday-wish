@@ -271,6 +271,7 @@ function celebrateAgain() {
 }
 
 
+
 // ==================================
 // 8. MEMORY PAGES
 // ==================================
@@ -278,17 +279,17 @@ function celebrateAgain() {
 const memories = [
     {
         date: "31 March 2026",
-        image: "images/photo1.jpg",
+        image: "Photo1.jpeg",
         story: "The day two souls met, truly recognized each other, and quietly decided to dream of a lifetime together. ❤️"
     },
     {
         date: "12 September 2026",
-        image: "images/photo2.jpg",
+        image: "Photo2.jpeg",
         story: "A little sweetness shared that day, a lifetime of togetherness promised in silence ❤️"
     },
     {
         date: "25 October 2026",
-        image: "images/photo3.jpg",
+        image: "Photo3.jpeg",
         story: "Our First Together Picture From Back Camera, a day with thousand conversations, and you also drink a new york coffee, countless smiles, and a night to remember forever. ❤️"
     }
 ];
