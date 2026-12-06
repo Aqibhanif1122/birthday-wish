@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Tasbiha Fatima | A Golden Birthday</title>
+
+    <!-- Luxury Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <header>
+        <div class="logo">T <span>✦</span> F</div>
+        <button id="musicButton" class="music-button" type="button" aria-pressed="false">
+            ♫ MUSIC OFF
+        </button>
+        <audio id="birthdayAudio" src="music.mp3" preload="metadata" loop></audio>
+    </header>
+
+    <main>
+
+        <!-- SCREEN 1: INTRO -->
+
+        <section class="screen active" id="screen1">
+
+            <div class="intro-content">
+
+                <p class="overline">A SPECIAL CELEBRATION</p>
+
+                <div class="gold-line"></div>
+
+                <h1>
+                    A DAY AS<br>
+                    <span>BEAUTIFUL AS YOU</span>
+                </h1>
+
+                <p class="description">
+                    Some moments deserve to be remembered forever.
+                    Tonight, this little world is all yours.
+                </p>
+
+                <button class="gold-button" onclick="nextScreen()">
+                    DISCOVER YOUR SURPRISE
+                    <span>✦</span>
+                </button>
+
+                <p class="bottom-text">
+                    MADE WITH LOVE · JUST FOR YOU
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 2: NAME REVEAL -->
+
+        <section class="screen" id="screen2">
+
+            <div class="content">
+
+                <p class="overline">TONIGHT IS ALL ABOUT YOU</p>
+
+                <div class="gold-line"></div>
+
+                <p class="small-heading">For the beautiful soul</p>
+
+                <h2 class="name">
+                    My<br>
+                    <span>Wifeeeyy</span>
+                </h2>
+
+                <p class="description">
+                    A special person deserves a special celebration.
+                    And this little surprise was created just for you.
+                </p>
+
+                <button class="gold-button" onclick="nextScreen()">
+                    CONTINUE <span>✦</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 3: PHOTO GALLERY -->
+
+        <section class="screen" id="screen3">
+
+            <div class="content">
+
+                <p class="overline">A COLLECTION OF MOMENTS</p>
+
+                <h2 class="section-title">
+                    Beautiful <span>Memories</span>
+                </h2>
+
+                <p class="description">
+                    Every picture holds a little story.
+                    Add your favourite memories below.
+                </p>
+
+                <div class="gallery">
+
+    <div class="memory-card" onclick="showMemory(0)">
+        <h3>31 March 2026</h3>
+        <img src="images/Photo1.jpeg" alt="Our Memory">
+        <p>Click to see this memory ❤️</p>
+    </div>
+
+    <div class="memory-card" onclick="showMemory(1)">
+        <h3>12 september 2026</h3>
+        <img src="images/Photo2.jpeg" alt="Our Memory">
+        <p>Click to see this memory ❤️</p>
+    </div>
+
+    <div class="memory-card" onclick="showMemory(2)">
+        <h3>25 October 2026</h3>
+        <img src="images/Photo3.jpeg" alt="Our Memory">
+        <p>Click to see this memory ❤️</p>
+    </div>
+
+</div>
+
+<div id="memoryPage" class="memory-page">
+    <button onclick="closeMemory()">← Back</button>
+    <h1 id="memoryDate"></h1>
+    <img id="memoryImage" src="" alt="Memory">
+    <p id="memoryStory"></p>
+</div>
+
+                <button class="gold-button" onclick="nextScreen()">
+                    NEXT SURPRISE <span>✦</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 4: BIRTHDAY CAKE -->
+
+        <section class="screen" id="screen4">
+
+            <div class="content">
+
+                <p class="overline">A WISH FOR YOUR SPECIAL DAY</p>
+
+                <h2 class="section-title">
+                    Make a <span>Wish</span>
+                </h2>
+
+                <div class="cake-area">
+
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+
+                    <div class="cake">
+                        <div class="cake-top"></div>
+                        <div class="cake-body"></div>
+                        <div class="cake-base"></div>
+                    </div>
+
+                </div>
+
+                <p class="description">
+                    Close your eyes, make a beautiful wish
+                    and tap the button below.
+                </p>
+
+                <button class="gold-button" onclick="makeWish()">
+                    AMEEEN ✨
+                </button>
+
+                <p id="wishMessage" class="wish-message"></p>
+
+                <button class="text-button" onclick="nextScreen()">
+                    SEE YOUR FINAL SURPRISE →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 5: FINAL LETTER -->
+
+        <section class="screen" id="screen5">
+
+            <div class="content final-card">
+
+                <p class="overline urdu-text" lang="ur" dir="rtl">عاقب کے دل سے ایک پیغام</p>
+
+                <div class="gold-line"></div>
+
+                <h2 class="final-title urdu-text" lang="ur" dir="rtl">
+                    سالگرہ مبارک
+                </h2>
+
+                <h2 class="final-name urdu-text" lang="ur" dir="rtl">
+                    تسبیحہ فاطمہ
+                </h2>
+
+                <div class="ornament">✦ ❀ ✦</div>
+
+                <div class="letter urdu-letter urdu-text" lang="ur" dir="rtl">
+                    <p>اللہ تمہارے نصیب دنیا کے بہترین نصیبوں میں لکھ دے۔</p>
+                    <p>تمہیں دنیا کی ہر وہ خوشی اور عزت ملے جو تمہاری روح کو سکون دے۔</p>
+                    <p>اللہ تمہاری زندگی کے ہر سفر کو آسان بنائے۔ آمین۔</p>
+                    <div class="urdu-poem">
+                        <p>جس جگہ قدم رکھے، وہ جہاں مبارک ہو</p>
+                        <p>ایک حسین پنچھی کو آسمان مبارک ہو</p>
+                        <p>ساری خوشیاں مل جائیں جن پر آپ کا حق ہو</p>
+                        <p>اے میرے پسندیدہ شخص، آپ کو جنم دن مبارک ہو</p>
+                    </div>
+                </div>
+
+                <p class="signature urdu-text" lang="ur" dir="rtl">
+                    ہمیشہ دعاؤں کے ساتھ ✨
+                </p>
+
+                <button class="gold-button" onclick="goToScreen(6)">
+                    ONE LAST LITTLE SURPRISE ✦
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 6: CHOOSE YOUR BIRTHDAY PLAN -->
+        <section class="screen" id="screen6">
+            <div class="content choice-content">
+                <p class="overline">YOUR HAPPINESS IS MY FAVOURITE GIFT</p>
+                <div class="gold-line"></div>
+                <h2 class="section-title">After this beautiful day,<br><span>what would you like?</span></h2>
+                <p class="description">Aapki har khwahish mere liye khaas hai, Mohtarma. So tell me, what should we do next?</p>
+                <div class="main-choices">
+                    <button class="choice-card" onclick="showPlanOptions('outing')">
+                        <span class="choice-icon">✧</span>
+                        <strong>Ghoomi Ghoomi</strong>
+                        <small>A little adventure, smiles & lovely moments</small>
+                    </button>
+                    <button class="choice-card" onclick="showPlanOptions('dinner')">
+                        <span class="choice-icon">♡</span>
+                        <strong>A lovely dinner & endless conversations</strong>
+                        <small>Good food, beautiful talks and just us</small>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCREEN 7: DESTINATION OPTIONS -->
+        <section class="screen" id="screen7">
+            <div class="content choice-content">
+                <p class="overline" id="planOverline">MADE JUST FOR YOU</p>
+                <div class="gold-line"></div>
+                <h2 class="section-title" id="planTitle">Where shall we go?</h2>
+                <p class="description" id="planDescription">You choose, Mohtarma. I'll be happy wherever we go together.</p>
+                <div class="destination-options" id="destinationOptions"></div>
+                <button class="text-button" onclick="goToScreen(6)">← GO BACK</button>
+            </div>
+        </section>
+
+        <!-- SCREEN 8: OTHER / WRITE YOUR CHOICE -->
+        <section class="screen" id="screen8">
+            <div class="content choice-content">
+                <p class="overline">YOUR WISH, MY PRIORITY</p>
+                <div class="gold-line"></div>
+                <h2 class="section-title">Aap kahan jana pasand karengi, <span>Mohtarma?</span></h2>
+                <p class="description">Tell me the place you've got in mind. I'm all ears. ❤️</p>
+                <textarea id="customChoice" class="custom-choice" placeholder="Write your favourite place here..."></textarea>
+                <button class="gold-button" onclick="submitCustomChoice()">THIS IS MY CHOICE ✦</button>
+                <button class="text-button" onclick="goToScreen(7)">← GO BACK</button>
+            </div>
+        </section>
+
+        <!-- SCREEN 9: THANK YOU -->
+        <section class="screen" id="screen9">
+            <div class="content final-card">
+                <p class="overline">ONE LAST THING FROM MY HEART</p>
+                <div class="gold-line"></div>
+                <div class="ornament">♡ ✦ ♡</div>
+                <h2 class="final-title">Thank You, My Love</h2>
+                <p class="letter thank-you-letter">
+                    Thank you for making my life so beautiful and happy.<br>
+                    I'm the happiest, Alhamdulillah, because I have you.<br><br>
+                    Once again, <span>Happy Birthday, Tasbiha Fatima!</span>
+                </p>
+                <p class="signature">Forever grateful for you. ❤️</p>
+                <button class="gold-button" onclick="celebrateAgain()">START AGAIN ✦</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
